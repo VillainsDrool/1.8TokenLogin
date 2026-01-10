@@ -23,5 +23,5 @@ jobs:
       - name: Upload Jar
         uses: actions/upload-artifact@v5.0.0
         with:
-          name: SchubiAuth.jar
+          name: 18TokenLogin.jar
           path: build/libs/*.jar
