@@ -15,9 +15,9 @@ plugins {
 
 apply plugin: "net.minecraftforge.gradle.forge"
 
-version = "2.0"
+version = "A"
 group = "schubilegend.dev"
-archivesBaseName = "SchubiAuth"
+archivesBaseName = "18TokenLogin"
 
 sourceCompatibility = targetCompatibility = 1.8
 compileJava.options.encoding = "UTF-8"
@@ -76,3 +76,4 @@ reobf {
 
     shadowJar {}
 }
+
