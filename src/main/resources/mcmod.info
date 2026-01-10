@@ -1,16 +1,15 @@
-[
-{
-  "modid": "schubiauth",
-  "name": "SchubiAuth",
-  "description": "SSID login Mod",
+[{
+  "modid": "tklogin18",
+  "name": "1.8.9 Token Login",
+  "description": "a simple accesstoken login mod for 1.8.9!",
   "version": "${version}",
   "mcversion": "${mcversion}",
   "url": "",
   "updateUrl": "",
-  "authorList": ["ExampleDude"],
+  "authorList": ["VillainsRule"],
   "credits": "",
   "logoFile": "",
   "screenshots": [],
   "dependencies": []
-}
-]
+}]
+
